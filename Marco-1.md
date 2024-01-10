@@ -1,30 +1,26 @@
-# Sistema de agendamento do refeitório escolar.
-
+# Sistema de Agendamento do Refeitório Escolar
 ## Visão Geral
-Este sistema faz que o aluno que virá jantar no refeitório, marque a sua presença. Para que seja evitado a falta ou a sobra de comida feita.
+Este sistema permite que os alunos agendem sua presença para o jantar no refeitório, evitando desperdício ou falta de comida.
 
 ## User Stories:
 
-### Para usuários:
-1. **Como um usuário,** eu quero poder fazer o agendamento para que eu consiga jantar na escola.
-2. **Como um usuário,** eu quero receber notificações para que eu consiga ver se tem janta ou não e caso eu tenha um aviso de ausência. 
+### Para Usuários:
+1. **Como usuário,** quero poder agendar minha presença para jantar na escola.
+2. **Como usuário,** quero receber notificações para verificar a disponibilidade do jantar e ser alertado em caso de ausência.
 
-### Para diretores e coordenadores:
-1. **Como um diretor,** eu quero poder monitorar e editar os agendamentos para que eu consiga ter controle de quantas pessoas irão.
-2. **Como um coordenador,** eu quero poder desbloquear os alunos para que eu consiga entender a sitação.
+### Para Diretores e Coordenadores:
+1. **Como diretor,** quero poder monitorar e editar os agendamentos para ter controle sobre o número de participantes.
+2. **Como coordenador,** quero poder desbloquear alunos para compreender a situação.
 
 ## Requisitos Não Funcionais:
-1. O site terá como mudar sua foto de perfil no site.
-2. O site terá como ver cada pessoa que marcou, para o administrador, com opções de marcar ausente.
-3. As pessoas que poderam modificar serão a diretoria e coordenadores, e para moderar, secretaria, porteiro e um controle.
-4. O sistema de bloqueio fará que a pessoa que ficou com 3 ausências seja bloqueado e para desbloquear, terá que contatar a diretoria ou coordenador.
+1. O site permitirá a alteração da foto de perfil.
+2. O site exibirá uma lista de participantes para administradores, com opções para marcar ausências.
+3. A capacidade de modificação será concedida à diretoria e coordenadores, enquanto a secretaria, porteiro e controle terão acesso moderado.
+4. O sistema de bloqueio impedirá que usuários com 3 ausências marquem presença, sendo necessário contato com diretores ou coordenadores para desbloqueio.
 
-## Regras de negócios:
-1. Caso marque e falte, terá o limite de de 3 ausências.
-2. Se chegar no limite de 3 faltas, será bloqueado de marcar a presença.
+## Regras de Negócios:
+1. O limite de 3 ausências resultará em bloqueio para marcar presença.
+2. Usuários bloqueados por 3 faltas precisarão contatar diretores ou coordenadores para desbloqueio.
 
 ## Tecnologias Utilizadas
-- Back-end: Node.js, Express
-- Front-end: React
-- Banco de dados: MongoDB
-- Servidor: AWS
+Back-end: Fig
