@@ -2,6 +2,10 @@
 ## Visão Geral
 Este sistema permite que os alunos agendem sua presença para o jantar no refeitório, evitando desperdício ou falta de comida.
 
+## Link do Trello
+https://trello.com/b/Zq8iveJJ/trabalho-1
+https://trello.com/b/CTIONecz/trabalho-do-refeitório
+
 ## User Stories:
 
 ### Para Usuários:
