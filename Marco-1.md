@@ -3,8 +3,8 @@
 Este sistema permite que os alunos agendem sua presença para o jantar no refeitório, evitando desperdício ou falta de comida.
 
 ## Link do Trello
-https://trello.com/b/Zq8iveJJ/trabalho-1
-https://trello.com/b/CTIONecz/trabalho-do-refeitório
+https://trello.com/invite/b/Zq8iveJJ/ATTIeb4f4850918f4f3ad39e2bf0b013c77554575D69/trabalho-1
+https://trello.com/invite/b/CTIONecz/ATTI76de407220976de26793d512da6cf3829B092EF5/trabalho-do-refeitorio
 
 ## User Stories:
 
@@ -13,14 +13,15 @@ https://trello.com/b/CTIONecz/trabalho-do-refeitório
 2. **Como usuário,** quero receber notificações para verificar a disponibilidade do jantar e ser alertado em caso de ausência.
 
 ### Para Diretores e Coordenadores:
-1. **Como diretor,** quero poder monitorar e editar os agendamentos para ter controle sobre o número de participantes.
-2. **Como coordenador,** quero poder desbloquear alunos para compreender a situação.
+1. **Como diretor,** quero poder monitorar os agendamentos para ter controle sobre o número de participantes.
+2. **Como diretor,** quero poder editar os participantes para que eu consiga desbloquear ou para bloquear manualmente.
+3. **Como diretor,** quero poder abrir o sistema para os alunos para que eles consigam agendar na hora certa.
 
 ## Requisitos Não Funcionais:
-1. O site permitirá a alteração da foto de perfil.
-2. O site exibirá uma lista de participantes para administradores, com opções para marcar ausências.
-3. A capacidade de modificação será concedida à diretoria e coordenadores, enquanto a secretaria, porteiro e controle terão acesso moderado.
-4. O sistema de bloqueio impedirá que usuários com 3 ausências marquem presença, sendo necessário contato com diretores ou coordenadores para desbloqueio.
+1. **Como um usuário,** quero colocar a uma foto para que vejam que é.
+2. **Como um monitor,** quero poder visualizar quem marcou a janta para que veja quem vai ir.
+3. **Como um desenvolvedor,** quero autorizar os diretores e coordenadores editar para que ele consiga ter uma maneira de controle do site.
+4. **Como um desenvolvedor,** quero adicionar um sistema de bloqueio automático para que o usuário receba a notificação avisando que sua conta foi bloqueada e para desbloquear, necessita entrar em contado com os administradores.  
 
 ## Regras de Negócios:
 1. O limite de 3 ausências resultará em bloqueio para marcar presença.
